@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Impact, Arial Narrow Bold', sans-serif;
+    line-height: 1.6;
+    color: #000;
+    background: #ffffff;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 10px;
+}
+
+header {
+    background: hsla(123, 63%, 32%, 0.589);
+    color: white;
+    padding: 45px 0;
+}
+
+header h1 {
+    float: left;
+    margin-left: 10px;
+}
+
+header nav {
+    float: right;
+    margin-right: 10px;
+}
+
+header nav a {
+    color: #f9f9f9;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+.hero {
+  background: url('') no-repeat center center/cover;  
+  color: hsl(325, 48%, 13%);
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.contato form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+
+footer {
+    background:hsla(123, 63%, 32%, 0.589);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    header h1
+    header nav {
+        float: none;
+        text-align: center;
+    }
+
+    header nav {
+        margin-top: 10px;
+    }
+}
